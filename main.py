@@ -9,7 +9,7 @@ Deterministic: the same single line on every run.
 import os
 from pathlib import Path
 
-LINE = "CALL ME BACK. I CALLED THREE TIMES. ARE YOU ALIVE OR WHAT???"
+LINE = "CALL ME BACK. I CALLED THREE TIMES. ARE YOU ALIVE OR WHAT? DO I HAVE TO COME THERE MYSELF?"
 
 
 def main() -> None:
